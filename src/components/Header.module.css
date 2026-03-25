@@ -1,0 +1,33 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 56px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  flex-shrink: 0;
+  gap: 16px;
+}
+.left { display: flex; align-items: center; gap: 16px; }
+.back {
+  display: flex; align-items: center; gap: 4px;
+  font-size: 10px; letter-spacing: .1em; color: var(--tm);
+  padding: 5px 10px; border-radius: var(--r);
+  border: 1px solid var(--border);
+  transition: all .15s;
+}
+.back:hover { color: var(--t); border-color: var(--border2); background: var(--surface2); }
+.logo { display: flex; align-items: center; gap: 10px; }
+.mark { font-size: 18px; color: var(--arch); transition: color .2s; }
+.title { font-family: var(--disp); font-weight: 800; font-size: 13px; letter-spacing: .07em; }
+.sub { font-size: 10px; letter-spacing: .1em; color: var(--tm); margin-top: 1px; }
+.meta { display: flex; align-items: center; gap: 12px; }
+.metaChip {
+  font-size: 9px; letter-spacing: .1em; padding: 3px 9px;
+  border-radius: 2px; font-weight: 500;
+}
+.metaAdj { font-size: 10px; color: var(--tm); }
